@@ -6,9 +6,8 @@ I'm Isaac and here is a list of projects I'm working on (publicly, tons more in 
 - [Incident Agent](https://github.com/Isaac12x/incident-resolver-agent): SRO, solves errors in production deployments automatically, tests them and opens ready-to-merge PR requests with the fixes and improvements for human review.
 - [LaunchControl](https://github.com/Isaac12x/launchd-control); MacOS systemd is a pain - so I built LaunchControl. Manage your startup scripts from a single place with a visual UI and other goodies that make it simple and painless.
 - [YT](https://github.com/Isaac12x/yt): a youtube app without ads, sorry youtube.
-- [Policy Acceptance Package](https://github.com/Isaac12x/policy-acceptance-module): policy acceptances are done wrong, this npm package fixes that.
-- [Chat Mock](https://github.com/Isaac12x/chatmock): mock and record chat conversations for marketing purposes.
-- [Clobook](https://github.com/Isaac12x/clobook): keep track of all that happens in Claude/Codex daily using markdown files.
+- [Policy Acceptance Package](https://github.com/Isaac12x/policy-acceptance-module): policy acceptances are done wrong, this npm package fixes that. (In need of some TLC at the minute).
+- [Chat Mock](https://github.com/Isaac12x/chatmock): mock and record chat conversations for marketing purposes. (In need of some TLC at the minute).
 - [gitignorio-cli](https://github.com/Isaac12x/gitignore-cli): a cli tool to auto create and auto update your gitignore files
 
 You can find more free software and my commercial products at:
